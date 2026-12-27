@@ -1,114 +1,69 @@
 <div align="center">
 
-# SYED BILAL
+# Syed Bilal
 
-### Backend Engineer · Full-Stack Developer
+### JavaScript Developer in Progress · Backend Engineering
 
-I build **APIs, systems, and full-stack products** with a focus on clean architecture, authentication, authorization, and real-world workflows.
+I’m focused on becoming a strong backend engineer by building practical applications, strengthening problem-solving skills, and understanding how software works under the hood.
 
-<br>
-
-[Portfolio](https://syedbilal.vercel.app) · [GitHub](https://github.com/iamsyedbilal) · [X](https://twitter.com/SyedBilal200)
+[Portfolio](https://syedbilal.vercel.app) · [GitHub](https://github.com/iamsyedbilal) · [LinkedIn](https://www.linkedin.com/) · [X](https://twitter.com/SyedBilal200)
 
 </div>
 
 ---
 
-## `01` — CURRENT FOCUS
+## Current Focus
 
-> **Building systems, not just features.**
+- JavaScript fundamentals and independent problem-solving
+- Data Structures & Algorithms with JavaScript
+- Node.js, Express.js and REST API design
+- SQL and PostgreSQL
+- Backend testing, security and system design
 
-Currently going deeper into:
+## Featured Projects
 
-`Backend Architecture` · `PostgreSQL` · `Authentication & Security` · `Testing` · `Linux` · `Docker` · `System Design` · `AI Engineering`
+| Project | Overview | Stack |
+|---|---|---|
+| [URL Shortener](https://github.com/iamsyedbilal/url_shortener) | Full-stack URL management, redirects, authentication and analytics foundations | React, TypeScript, Express, MongoDB |
+| [Project Management System](https://github.com/iamsyedbilal/project_management_system) | Workspace for projects, members, tasks and subtasks | React, TypeScript, Node.js, Express |
+| [ClientFlow](https://github.com/iamsyedbilal/clientflow) | Freelancer-focused SaaS project | See repository |
+| [RestoMetrics](https://github.com/iamsyedbilal/RestoMetrics) | Restaurant analytics application | See repository |
+| [JavaScript Logic Practice](https://github.com/iamsyedbilal/js-logic-daily) | Daily exercises and small projects to strengthen core JavaScript | JavaScript |
+| [DSA Journey](https://github.com/iamsyedbilal/dsa-journey) | Topic-wise data structures and algorithms practice | JavaScript |
 
----
+## Technology
 
-## `02` — FEATURED PROJECT
+**Languages:** JavaScript · TypeScript · SQL
 
-### 🚀 [Project Management System](https://github.com/iamsyedbilal/project_management_system)
+**Backend:** Node.js · Express.js · REST APIs
 
-A full-stack workspace for teams to manage:
+**Frontend:** React · HTML · CSS
 
-**Projects → Members → Tasks → Subtasks → Notes**
+**Data:** MongoDB · PostgreSQL (learning)
 
-Built with:
+**Tools:** Git · GitHub · Postman
 
-`React 19` · `TypeScript` · `Vite` · `Tailwind CSS` · `Node.js` · `Express` · `MongoDB` · `Mongoose` · `JWT`
+## How I Learn
 
-- 🔐 JWT authentication with refresh-token flow
-- 🛡️ Backend-enforced role-based permissions
-- 👥 Project-level member management
-- ✅ Task assignment and status tracking
-- 🧩 Hierarchical subtasks
-- 📎 Multiple task attachments
-- 📝 Project notes
-- 📧 Email verification and password recovery
-- 🧱 Layered backend architecture
+I prefer understanding the problem before writing code:
 
-**[View the project →](https://github.com/iamsyedbilal/project_management_system)**
+1. Break the problem into smaller parts.
+2. Write the approach in plain language.
+3. Implement and test the solution.
+4. Review edge cases and improve the code.
+5. Document what I learned.
 
----
+## Engineering Principles
 
-## `03` — SELECTED WORK
-
-| Project | What it is |
-|---|---|
-| **Project Management System** | Full-stack team/project workspace |
-| **ClientFlow** | Freelancer SaaS platform |
-| **RestoMetrics** | Restaurant analytics platform |
-| **NetflixGPT** | AI-powered movie discovery |
-| **Bookmark Manager** | Authenticated bookmark management |
-| **URL Shortener** | Backend-focused system with auth, sessions, rate limiting and testing |
-
----
-
-## `04` — ENGINEERING PHILOSOPHY
-
-```text
-BUILD
-  ↓
-BREAK
-  ↓
-DEBUG
-  ↓
-UNDERSTAND
-  ↓
-IMPROVE
-  ↓
-REPEAT
-```
-
-I don't just want to know **how** something works.
-
-I want to understand **why it works, how it breaks, and how to build it better.**
-
----
-
-## `05` — STACK
-
-**Frontend**
-
-React · Next.js · TypeScript · JavaScript · Tailwind CSS
-
-**Backend**
-
-Node.js · Express · REST APIs · PostgreSQL · MongoDB · Redis
-
-**Infrastructure**
-
-Docker · Linux · Vercel · Git
-
----
+- Understand fundamentals before adding abstractions.
+- Prefer readable, maintainable code.
+- Test assumptions and handle failure cases.
+- Build projects incrementally instead of copying complete solutions.
 
 <div align="center">
 
-### BUILDING IN PUBLIC
+[![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamsyedbilal&theme=github_dark)](https://github.com/iamsyedbilal)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamsyedbilal&theme=github_dark" width="100%" alt="GitHub contribution activity" />
-
-<br><br>
-
-<sub>building quietly · learning deeply · shipping consistently</sub>
+<sub>Learning consistently. Building deliberately. Improving one commit at a time.</sub>
 
 </div>
