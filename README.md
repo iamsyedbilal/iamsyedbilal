@@ -20,14 +20,16 @@ I’m focused on becoming a strong backend engineer by building practical applic
 - SQL and PostgreSQL
 - Backend testing, security and system design
 
-## Featured Projects
+## Selected Projects — Work in Progress
+
+These repositories represent experiments and ongoing builds. They are not presented as finished or production-ready products. Feature lists and completion status should be checked in each repository.
 
 | Project | Overview | Stack |
 |---|---|---|
-| [URL Shortener](https://github.com/iamsyedbilal/url_shortener) | Full-stack URL management, redirects, authentication and analytics foundations | React, TypeScript, Express, MongoDB |
-| [Project Management System](https://github.com/iamsyedbilal/project_management_system) | Workspace for projects, members, tasks and subtasks | React, TypeScript, Node.js, Express |
-| [ClientFlow](https://github.com/iamsyedbilal/clientflow) | Freelancer-focused SaaS project | See repository |
-| [RestoMetrics](https://github.com/iamsyedbilal/RestoMetrics) | Restaurant analytics application | See repository |
+| [URL Shortener](https://github.com/iamsyedbilal/url_shortener) | Full-stack learning project exploring URL management, authentication and API design | React, TypeScript, Express, MongoDB |
+| [Project Management System](https://github.com/iamsyedbilal/project_management_system) | Ongoing full-stack project exploring team and task workflows | React, TypeScript, Node.js, Express |
+| [ClientFlow](https://github.com/iamsyedbilal/clientflow) | Freelancer-focused SaaS build; ongoing development | Next.js, TypeScript, Supabase |
+| [RestoMetrics](https://github.com/iamsyedbilal/RestoMetrics) | Restaurant analytics dashboard project | React, TypeScript, Supabase |
 | [JavaScript Logic Practice](https://github.com/iamsyedbilal/js-logic-daily) | Daily exercises and small projects to strengthen core JavaScript | JavaScript |
 | [DSA Journey](https://github.com/iamsyedbilal/dsa-journey) | Topic-wise data structures and algorithms practice | JavaScript |
 
