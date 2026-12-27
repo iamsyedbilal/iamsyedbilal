@@ -6,7 +6,7 @@
 
 I’m focused on becoming a strong backend engineer by building practical applications, strengthening problem-solving skills, and understanding how software works under the hood.
 
-[Portfolio](https://syedbilal.vercel.app) · [GitHub](https://github.com/iamsyedbilal) · [LinkedIn](https://www.linkedin.com/) · [X](https://twitter.com/SyedBilal200)
+[Portfolio](https://syedbilal.vercel.app) · [GitHub](https://github.com/iamsyedbilal) · [X](https://twitter.com/SyedBilal200)
 
 </div>
 
